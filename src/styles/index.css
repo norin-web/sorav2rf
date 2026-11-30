@@ -626,5 +626,5 @@ mark { background: color-mix(in srgb, var(--sky) 35%, transparent); color: var(-
 
 /* privacy: the app mascot, large and still */
 .mascot { justify-self: center; width: min(100%, 460px); }
-.mascot img { width: 100%; height: auto; filter: drop-shadow(-14px 28px 40px rgba(16, 30, 78, 0.16)); }
+.mascot img { width: 100%; height: auto; filter: drop-shadow(-14px 28px 40px color-mix(in srgb, var(--blue-deep) 16%, transparent)); }
 @media (max-width: 640px) { .mascot { width: min(100%, 280px); } }
