@@ -2,7 +2,7 @@
 // Claims follow the operator's Privacy Policy and Terms of Use and the app's own screens.
 
 export const site = {
-  brand: "Sora V2",
+  brand: "Sora",
   email: "robertapple@firservisi.it.com",
   year: new Date().getFullYear(),
   operator: "FIR SERVISI j.d.o.o.",
@@ -55,7 +55,7 @@ export const modes = [
   {
     img: "/images/tpl-croc.webp",
     title: "Text to Video",
-    text: "Write what happens in the scene (the place, the light, the mood) and Sora V2 turns it into a video.",
+    text: "Write what happens in the scene (the place, the light, the mood) and Sora turns it into a video.",
     meta: "From words",
   },
   {
@@ -94,7 +94,7 @@ export const facts = [
 ];
 
 export const steps = [
-  { tag: "App Store", title: "Get the app", text: "Download Sora V2 on your iPhone. There is no sign-up: the app works without an account." },
+  { tag: "App Store", title: "Get the app", text: "Download Sora on your iPhone. There is no sign-up: the app works without an account." },
   { tag: "Image or Text", title: "Pick a mode", text: "Switch between Image to Video and Text to Video at the top of the create screen." },
   { tag: "Prompt", title: "Describe the scene", text: "Type your idea, choose a format, or let the enhancer write the details for you." },
   { tag: "Create Video", title: "Make it move", text: "Tap Create Video. The finished clip lands in History, ready to save or share." },
@@ -125,12 +125,12 @@ export const faq: Faq[] = [
   { topic: "Creating", q: "Which video formats can I choose?", a: "1:1, 16:9 or 4:3. Tap the format button under the prompt box (it shows 1:1 at first) and pick the one you need." },
   { topic: "Creating", q: "The video isn't what I imagined. What can I do?", a: "AI results can be unexpected or inaccurate. Add more detail to the prompt, try the enhancer, or edit the prompt on the result screen and tap Create another." },
   { topic: "Photos & camera", q: "Why does the app ask for Camera and Photos access?", a: "Camera is used when you take a photo for Image to Video, Photos when you pick an existing image or save a finished video to your library. The app doesn't scan your photo library." },
-  { topic: "Photos & camera", q: "I said no to a permission. How do I turn it on?", a: "Open the iPhone Settings app, find Sora V2 and allow Camera or Photos there. Without the permission, the feature that needs it won't work." },
+  { topic: "Photos & camera", q: "I said no to a permission. How do I turn it on?", a: "Open the iPhone Settings app, find Sora and allow Camera or Photos there. Without the permission, the feature that needs it won't work." },
   { topic: "Library", q: "Where are my videos saved?", a: "In History, inside the app on your iPhone. A video you save to Photos becomes a separate copy in your photo library." },
   { topic: "Library", q: "How do I delete videos?", a: "Delete a video from its result screen, or open History, tap Select and choose the videos to remove. There's no single “clear all” button, but you can select every video and delete them together." },
   { topic: "Library", q: "What happens to my videos if I delete the app?", a: "iOS removes the app's storage together with its history. Videos you saved to Photos stay there until you delete them in the Photos app." },
   { topic: "Library", q: "How do I share a video?", a: "Use the share button on the result screen and pick a destination. Once a video leaves the app, the service or person you sent it to controls it." },
-  { topic: "Privacy", q: "Do I need an account?", a: "No. Sora V2 has no accounts or login." },
+  { topic: "Privacy", q: "Do I need an account?", a: "No. Sora has no accounts or login." },
   { topic: "Privacy", q: "What is sent when I create a video?", a: "Your text prompt and, for Image to Video, the photo you chose are sent to third-party AI providers to generate the video. The enhancer sends only the prompt text. The full list is in the Privacy Policy." },
   { topic: "Privacy", q: "Is there an age limit?", a: "Yes, the app is intended for people aged 16 and older." },
 ];

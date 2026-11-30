@@ -15,7 +15,7 @@ export default function About() {
         <div className="container phero__in">
           <Reveal className="pill">About</Reveal>
           <Split as="h1" className="h1" lines={["A small app", "for big ideas."]} />
-          <Reveal as="p" className="lead">Sora V2 is made by {site.operator}, a company based in Zagreb, Croatia.</Reveal>
+          <Reveal as="p" className="lead">Sora is made by {site.operator}, a company based in Zagreb, Croatia.</Reveal>
         </div>
       </section>
 
@@ -29,7 +29,7 @@ export default function About() {
               The app stays deliberately simple: one screen to create, a set of templates when you need a nudge, and a History that lives on your iPhone.
             </Reveal>
           </div>
-          <Reveal><Phone src="/images/templates.webp" alt="Templates screen in Sora V2" /></Reveal>
+          <Reveal><Phone src="/images/templates.webp" alt="Templates screen in Sora" /></Reveal>
         </div>
       </section>
 

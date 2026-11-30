@@ -47,7 +47,7 @@ export default function Footer() {
           <button onClick={() => scrollTo({ top: 0 })}>Back to top ↑</button>
         </div>
       </div>
-      <div className="wordmark" aria-hidden="true">Sora V2</div>
+      <div className="wordmark" aria-hidden="true">Sora</div>
     </footer>
   );
 }

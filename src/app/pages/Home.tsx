@@ -54,7 +54,7 @@ export default function Home() {
           </Reveal>
           <Split as="h1" className="h1" lines={["Your ideas, in motion."]} />
           <Reveal as="p" className="lead" delay={150}>
-            Sora V2 turns a written prompt or a photo into a short AI video, with templates, styles and three formats to start from.
+            Sora turns a written prompt or a photo into a short AI video, with templates, styles and three formats to start from.
           </Reveal>
           <Reveal className="btns" delay={250}>
             <Btn href={app.url}>Download on the App Store</Btn>
@@ -68,7 +68,7 @@ export default function Home() {
           <div className="horizon" aria-hidden="true" />
           <div className="hero__phones">
             <Phone src="/images/text-to-video.webp" alt="" className="phone--l" />
-            <Phone src="/images/home.webp" alt="Sora V2 create screen with Image to Video selected" className="phone--main" eager />
+            <Phone src="/images/home.webp" alt="Sora create screen with Image to Video selected" className="phone--main" eager />
             <Phone src="/images/templates.webp" alt="" className="phone--r" />
           </div>
         </div>
@@ -170,7 +170,7 @@ export default function Home() {
               </ul>
               <div className="flow__core">
                 <img src={img("/images/mascot.webp")} alt="" width={76} height={76} loading="lazy" />
-                Sora V2
+                Sora
               </div>
               <ul className="flow__col" aria-label="Where the video goes">
                 {flow.outputs.map((n) => (

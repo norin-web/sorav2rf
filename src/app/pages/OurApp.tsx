@@ -24,7 +24,7 @@ export default function OurApp() {
         <div className="stars" aria-hidden="true" />
         <div className="container phero__in">
           <Reveal className="pill">The app</Reveal>
-          <Split as="h1" className="h1" lines={["Sora V2,", "screen by screen."]} />
+          <Split as="h1" className="h1" lines={["Sora,", "screen by screen."]} />
           <Reveal as="p" className="lead">A create screen, a template library, a result player and a history of everything you’ve made. That’s the whole app.</Reveal>
           <Reveal className="btns"><Btn href={app.url}>Download on the App Store</Btn></Reveal>
         </div>

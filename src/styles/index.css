@@ -433,7 +433,7 @@ ul { margin: 0; padding: 0; list-style: none; }
 .footer__copy { display: flex; justify-content: space-between; align-items: center; gap: 20px; flex-wrap: wrap; border-top: 1px solid var(--line); padding: 24px 0; color: var(--muted); font-size: 14px; }
 .footer__copy button { color: var(--text-2); min-height: 44px; }
 .footer__copy button:hover { color: var(--text); }
-.wordmark { font-weight: 700; letter-spacing: -0.06em; line-height: 0.78; font-size: clamp(88px, 22.5vw, 330px); white-space: nowrap; text-align: center; margin-bottom: -0.06em; user-select: none;
+.wordmark { font-weight: 700; letter-spacing: -0.06em; line-height: 0.78; font-size: clamp(120px, 34vw, 490px); white-space: nowrap; text-align: center; margin-bottom: -0.06em; user-select: none;
   background: linear-gradient(180deg, color-mix(in srgb, var(--c-13) 16%, transparent), color-mix(in srgb, var(--c-13) 2%, transparent) 85%); -webkit-background-clip: text; background-clip: text; color: transparent; }
 
 /* ---------- inner pages ---------- */

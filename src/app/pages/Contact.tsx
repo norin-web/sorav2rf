@@ -32,8 +32,8 @@ export default function Contact() {
       document.getElementById(e.email ? "f-email" : "f-message")?.focus();
       return;
     }
-    const body = `${v.message}\n\n${v.name || "Sora V2 user"} (${v.email})`;
-    location.href = `mailto:${site.email}?subject=${encodeURIComponent(`Sora V2: ${topic}`)}&body=${encodeURIComponent(body)}`;
+    const body = `${v.message}\n\n${v.name || "Sora user"} (${v.email})`;
+    location.href = `mailto:${site.email}?subject=${encodeURIComponent(`Sora: ${topic}`)}&body=${encodeURIComponent(body)}`;
     setSent(true);
   };
 
@@ -43,7 +43,7 @@ export default function Contact() {
         <div className="hero__bg" aria-hidden="true" />
         <div className="container phero__in">
           <Split as="h1" className="h1" lines={["Contact"]} />
-          <Reveal as="p" className="lead">Questions, problems or ideas for Sora V2? Write to us.</Reveal>
+          <Reveal as="p" className="lead">Questions, problems or ideas for Sora? Write to us.</Reveal>
         </div>
       </section>
       <section className="section section--tight">
