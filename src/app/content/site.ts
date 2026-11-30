@@ -39,9 +39,9 @@ export const features = [
   { icon: "frame", title: "Three formats", text: "1:1, 16:9 or 4:3, chosen with the button right under the prompt." },
   { icon: "refresh", title: "Another take", text: "Tap Create another on the result screen to try the idea again." },
   { icon: "pencil", title: "Edit the prompt", text: "Change or copy the prompt right under the finished video." },
-  { icon: "heart", title: "Favorites", text: "Mark the videos you want to find again first." },
+  { icon: "heart", title: "Favorites", text: "Mark the videos you like best." },
   { icon: "download", title: "Save to Photos", text: "Download a finished video to your photo library." },
-  { icon: "share", title: "Share", text: "Send a video through any app on your iPhone." },
+  { icon: "share", title: "Share", text: "Send a video through iOS to the app or person you choose." },
   { icon: "trash", title: "Select and delete", text: "Pick several videos in History and remove them together." },
 ];
 
@@ -103,7 +103,7 @@ export const steps = [
 export const privacyPoints = [
   "No account or login, nothing to sign up for",
   "Videos and history are kept in the app on your iPhone",
-  "A prompt and, for Image to Video, one photo go to AI providers only when you create a video",
+  "A prompt and, for Image to Video, one photo go to AI providers when you create a video; the enhancer sends only the prompt",
   "Delete one video, or select them all and delete together",
   "Camera and Photos are used only when you choose them",
 ];
@@ -124,14 +124,14 @@ export const faq: Faq[] = [
   { topic: "Creating", q: "What does the prompt enhancer do?", a: "It expands the text you typed into a more detailed prompt and puts it back in the prompt field, so you can read it and edit it before creating the video." },
   { topic: "Creating", q: "Which video formats can I choose?", a: "1:1, 16:9 or 4:3. Tap the format button under the prompt box (it shows 1:1 at first) and pick the one you need." },
   { topic: "Creating", q: "The video isn't what I imagined. What can I do?", a: "AI results can be unexpected or inaccurate. Add more detail to the prompt, try the enhancer, or edit the prompt on the result screen and tap Create another." },
-  { topic: "Photos & camera", q: "Why does the app ask for Camera and Photos access?", a: "Camera is used when you take a photo for Image to Video, Photos when you pick an existing image or save a finished video to your library. The app doesn't scan your photo library." },
-  { topic: "Photos & camera", q: "I said no to a permission. How do I turn it on?", a: "Open the iPhone Settings app, find Sora and allow Camera or Photos there. Without the permission, the feature that needs it won't work." },
+  { topic: "Photos & camera", q: "Why does the app ask for Camera and Photos access?", a: "Camera is used when you take a photo for Image to Video, Photos when you pick an existing image or save a finished video to your library. The app doesn’t continuously scan your photo library." },
+  { topic: "Photos & camera", q: "I said no to a permission. How do I turn it on?", a: "Open the iPhone Settings app, find Sora and allow Camera or Photos there. Without it, the feature that needs it may not work." },
   { topic: "Library", q: "Where are my videos saved?", a: "In History, inside the app on your iPhone. A video you save to Photos becomes a separate copy in your photo library." },
   { topic: "Library", q: "How do I delete videos?", a: "Delete a video from its result screen, or open History, tap Select and choose the videos to remove. There's no single “clear all” button, but you can select every video and delete them together." },
   { topic: "Library", q: "What happens to my videos if I delete the app?", a: "iOS removes the app's storage together with its history. Videos you saved to Photos stay there until you delete them in the Photos app." },
   { topic: "Library", q: "How do I share a video?", a: "Use the share button on the result screen and pick a destination. Once a video leaves the app, the service or person you sent it to controls it." },
   { topic: "Privacy", q: "Do I need an account?", a: "No. Sora has no accounts or login." },
-  { topic: "Privacy", q: "What is sent when I create a video?", a: "Your text prompt and, for Image to Video, the photo you chose are sent to third-party AI providers to generate the video. The enhancer sends only the prompt text. The full list is in the Privacy Policy." },
+  { topic: "Privacy", q: "What is sent when I create a video?", a: "Your text prompt and, for Image to Video, the photo you chose are sent to third-party AI providers to generate the video. The enhancer sends only the prompt text. These providers may process and keep the data under their own policies; details are in the Privacy Policy." },
   { topic: "Privacy", q: "Is there an age limit?", a: "Yes, the app is intended for people aged 16 and older." },
 ];
 

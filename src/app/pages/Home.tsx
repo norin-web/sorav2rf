@@ -139,7 +139,7 @@ export default function Home() {
             <Reveal className="pill">How it works</Reveal>
             <Split className="h2" lines={["From prompt to video"]} />
             <Reveal as="p" className="lead">
-              Words, a photo or a template go in. A finished clip comes out and stays in your History until you save, share or delete it.
+              Words, a photo or a template go in. A finished clip comes out and stays in your History, where you can save, share or delete it.
             </Reveal>
           </div>
           <Reveal className="flow">
