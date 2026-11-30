@@ -1,4 +1,3 @@
-import { useState } from "react";
 import { Link } from "react-router";
 import { ArrowRight, ArrowUpRight, Check, Sparkles } from "lucide-react";
 import { app, facts, faq, features, flow, homeFaq, modes, privacyPoints, steps, templates } from "../content/site";
@@ -12,13 +11,6 @@ import Accordion from "../components/Accordion";
 import Cta from "../components/Cta";
 
 // the ratios the app's format button offers
-const FORMATS = {
-  square: { label: "1:1", w: 250, h: 250 },
-  wide: { label: "16:9", w: 300, h: 169 },
-  classic: { label: "4:3", w: 288, h: 216 },
-} as const;
-type Format = keyof typeof FORMATS;
-
 const gallery = [
   [
     "/images/tpl-florist.webp", "/images/tpl-frog.webp", "/images/tpl-gym.webp", "/images/tpl-croc.webp",
@@ -38,10 +30,6 @@ const wires = [
 ];
 
 export default function Home() {
-  const [mode, setMode] = useState<"image" | "text">("image");
-  const [format, setFormat] = useState<Format>("square");
-  const f = FORMATS[format];
-
   return (
     <>
       {/* S01 Hero */}
@@ -190,52 +178,6 @@ export default function Home() {
         </div>
       </section>
 
-      {/* S06 Shape it (interactive) */}
-      <section className="section">
-        <div className="container">
-          <Reveal className="shape">
-            <div className="shape__in">
-              <div className="shape__ctl">
-                <span className="pill" style={{ justifySelf: "start" }}>Try it here</span>
-                <Split className="h2" lines={["Choose how it starts", "and how it’s framed."]} />
-                <div className="ctl">
-                  <div className="ctl__label"><span id="lbl-mode">Mode</span><em>{mode === "image" ? "Image to Video" : "Text to Video"}</em></div>
-                  <div className="seg" role="group" aria-labelledby="lbl-mode">
-                    <button aria-pressed={mode === "image"} onClick={() => setMode("image")}>Image to Video</button>
-                    <button aria-pressed={mode === "text"} onClick={() => setMode("text")}>Text to Video</button>
-                  </div>
-                </div>
-                <div className="ctl">
-                  <div className="ctl__label"><span id="lbl-format">Format</span><em>{f.label}</em></div>
-                  <div className="seg" role="group" aria-labelledby="lbl-format">
-                    {(Object.keys(FORMATS) as Format[]).map((k) => (
-                      <button key={k} aria-pressed={format === k} onClick={() => setFormat(k)}>{FORMATS[k].label}</button>
-                    ))}
-                  </div>
-                </div>
-                <p className="shape__note">In the app, the mode switch sits at the top of the create screen and the format button right under the prompt.</p>
-              </div>
-              <div className="shape__view">
-                <div className="tabs__phone shape__phone">
-                  <div className="phone phone--fade">
-                    <img src={img("/images/home.webp")} alt="Image to Video mode" className={mode === "image" ? "is-on" : ""} loading="lazy" />
-                    <img src={img("/images/text-to-video.webp")} alt="Text to Video mode" className={mode === "text" ? "is-on" : ""} loading="lazy" />
-                  </div>
-                </div>
-                <div className="preview">
-                  <div className="preview__box">
-                    <div className="preview__frame" style={{ ["--w" as string]: f.w, ["--h" as string]: f.h }}>
-                      <img src={img(mode === "image" ? "/images/tpl-florist.webp" : "/images/tpl-croc.webp")} alt="" loading="lazy" />
-                    </div>
-                  </div>
-                  <span className="preview__cap">{f.label}</span>
-                </div>
-              </div>
-            </div>
-          </Reveal>
-        </div>
-      </section>
-
       {/* S07 Steps */}
       <section className="section">
         <div className="container">
@@ -268,22 +210,8 @@ export default function Home() {
             </ul>
             <Btn to="/privacy" variant="ghost">Read the Privacy Policy</Btn>
           </div>
-          <Reveal className="orbit" aria-hidden="true">
-            <span className="orbit__ring" />
-            <span className="orbit__ring" />
-            <span className="orbit__ring" />
-            <span className="orbit__clip"><span className="orbit__sweep" /></span>
-            <span className="orbit__core"><img src={img("/images/mascot.webp")} alt="" loading="lazy" /></span>
-            {[
-              ["library", 50, 0],
-              ["heart", 93, 25],
-              ["download", 93, 75],
-              ["share", 50, 100],
-              ["image", 7, 75],
-              ["camera", 7, 25],
-            ].map(([n, x, y]) => (
-              <span key={n as string} className="orbit__node" style={{ left: `${x}%`, top: `${y}%` }}><Icon name={n as string} /></span>
-            ))}
+          <Reveal className="mascot">
+            <img src={img("/images/mascot.webp")} alt="Sora mascot" width={1000} height={1000} loading="lazy" />
           </Reveal>
         </div>
       </section>
