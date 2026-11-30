@@ -32,8 +32,8 @@ jobs:
       - run: pnpm run build
       - run: cp dist/index.html dist/404.html
       - run: for r in app about support contact feedback privacy terms; do mkdir -p dist/$r && cp dist/index.html dist/$r/index.html; done
-      - uses: actions/configure-pages@v4
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v4
         with:
           path: dist
       - uses: actions/deploy-pages@v4
