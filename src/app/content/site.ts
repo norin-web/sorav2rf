@@ -7,7 +7,7 @@ export const site = {
   year: new Date().getFullYear(),
   operator: "FIR SERVISI j.d.o.o.",
   address: "Filipci 3, 10000 Zagreb, Hrvatska",
-  url: "https://norin-web.github.io/sorav2rf/",
+  url: "https://sora-ai.click/",
 };
 
 export const app = {

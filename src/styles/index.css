@@ -628,3 +628,10 @@ mark { background: color-mix(in srgb, var(--sky) 35%, transparent); color: var(-
 .mascot { justify-self: center; width: min(100%, 460px); }
 .mascot img { width: 100%; height: auto; filter: drop-shadow(-14px 28px 40px color-mix(in srgb, var(--blue-deep) 16%, transparent)); }
 @media (max-width: 640px) { .mascot { width: min(100%, 280px); } }
+
+/* home hero: looping space footage, fading into the page below */
+.hero__video { position: absolute; left: 0; right: 0; top: 0; height: min(100%, 1100px); pointer-events: none;
+  -webkit-mask: linear-gradient(180deg, var(--c-11) 0%, var(--c-11) 55%, transparent 100%);
+  mask: linear-gradient(180deg, var(--c-11) 0%, var(--c-11) 55%, transparent 100%); }
+.hero__video video { width: 100%; height: 100%; object-fit: cover; opacity: 0.7; }
+.hero__video::after { content: ""; position: absolute; inset: 0; background: radial-gradient(60% 55% at 50% 38%, color-mix(in srgb, var(--bg) 55%, transparent), transparent 75%); }

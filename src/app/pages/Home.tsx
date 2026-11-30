@@ -9,6 +9,7 @@ import Split from "../components/Split";
 import Icon from "../components/Icon";
 import Accordion from "../components/Accordion";
 import Cta from "../components/Cta";
+import HeroVideo from "../components/HeroVideo";
 
 // the ratios the app's format button offers
 const gallery = [
@@ -34,8 +35,8 @@ export default function Home() {
     <>
       {/* S01 Hero */}
       <section className="hero">
+        <HeroVideo />
         <div className="hero__bg" aria-hidden="true" />
-        <div className="stars" aria-hidden="true" />
         <div className="container hero__copy">
           <Reveal className="pill">
             <Sparkles size={14} aria-hidden="true" /> AI video maker for iPhone
